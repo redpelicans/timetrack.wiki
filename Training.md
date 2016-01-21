@@ -51,4 +51,8 @@
 [Worker] implement a page (Timesheet or Invoices or ...)
 
 
+##### Step7
+
+[Worker] add SPA tests
+
 
