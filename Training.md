@@ -42,3 +42,13 @@
 
 ##### Step5
 
+[Worker] migrate from reflux to redux
+[Worker] migrate from in house routing to redux-router (to be checked)
+
+
+##### Step6
+
+[Worker] implement a page (Timesheet or Invoices or ...)
+
+
+
