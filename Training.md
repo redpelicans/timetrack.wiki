@@ -58,4 +58,7 @@
 
 [Worker] add SPA tests
 
+##### Step8
+
+[Worker] must write a blog
 
