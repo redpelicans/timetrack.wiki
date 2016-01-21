@@ -1,23 +1,32 @@
-#### React
+#### Subjects to cover
 
-#### Redux
+* Redux
+* Fetching Data from server
+* SPA Routing
+* Flexbox
+* Less or Saas
+* forms management
+* authentification/autorisation
+* SocketIO
+* Isomorphic JS 
+* Webpack / server boilerplate
+* Client tests
+* Server tests
+* Docker
 
-#### Fetch Data from server
+#### Program
 
-#### SPA Routing
+##### Step1
 
-#### Flexbox
+[RP] supply a server side version of timetrack without auth
+[Worker] should deliver a company page just to show existing companies in a simple html rendering, we should be able to filter by names => Goal is to implement first react/redux view from backend data.
 
-#### Less or Saas
 
-#### SocketIO
+##### Step2
 
-#### Isomorphic JS 
+[Worker] should add a form to update company's name
+=> Goal is to use routes and formo
 
-#### Webpack / server boilerplate
 
-#### Client tests
+##### Step3
 
-#### Server tests
-
-#### Docker
