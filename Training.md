@@ -30,3 +30,15 @@
 
 ##### Step3
 
+[Worker] should use bootstrap layout and flexbox to render 2 previous pages
+
+
+##### Step4
+
+[RP] deliver full timetrack package
+[Worker] document authentification / autorisation principes
+[Worker] add user/password login method
+
+
+##### Step5
+
