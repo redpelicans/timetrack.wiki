@@ -1,3 +1,3 @@
 Welcome to the timetrack wiki!
 
-* program training
+* [Program training](https://github.com/redpelicans/timetrack/wiki/Training)
