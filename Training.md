@@ -13,6 +13,7 @@
 * Client tests
 * Server tests
 * Docker
+* MongoDB
 
 #### Program
 
@@ -49,6 +50,8 @@
 ##### Step6
 
 [Worker] implement a page (Timesheet or Invoices or ...)
+
+=> Goal is to managed all technos (Nodejs, less, MongoDB, socketIO, ...) 
 
 
 ##### Step7
