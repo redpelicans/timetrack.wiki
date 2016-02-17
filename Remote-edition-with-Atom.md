@@ -2,7 +2,7 @@
 
 > Supported editors: Atom / TextMate / SublimeText
 
-> this document will describe how to configure it with Atom
+> this document will describe the method for Atom, but you can do this with others, the only difference being the editor plugin
 
 ##### On the client
 * Install the plugin *remote-atom*
