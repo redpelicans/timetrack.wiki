@@ -33,4 +33,4 @@ Use the alias **rp3r** to connect to your server.
 
 Now you can use **rmate** to edit your file, it should open a new tab in Atom (and focus the window :+1:).
 
-> When you save a file, the file is send to the server, and refreshed; it allow the WebpackHotMiddleware to watch every modification of files, without having to close the editor. tl;dr : enjoy the live-reload when you :w
+> When you save a file, the file is send to the server, and refreshed; it allows the WebpackHotMiddleware to watch every modification of files, without having to close the editor. tl;dr : enjoy the live-reload when you :w
