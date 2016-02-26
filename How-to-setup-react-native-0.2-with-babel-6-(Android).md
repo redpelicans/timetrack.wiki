@@ -82,6 +82,21 @@ It could take a while.
 
 **At this point, you should have the default hello world displaying on your device, not really awesome, but if it works, you can work with babel 6 and his presets react-native and stage-0 :)**
 
+Troubleshooting
+-----------------
+If react-native say something like that : 
+```
+Looks like you installed react-native globally, maybe you meant react-native-cli?
+To fix the issue, run:
+npm uninstall -g react-native
+npm install -g react-native-cli
+```
+
+remove react-native local binary:
+```
+rm -f node_modules/.bin/react-native
+```
+
 
 Boilerplate
 -----------
