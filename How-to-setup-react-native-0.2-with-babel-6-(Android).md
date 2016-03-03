@@ -38,7 +38,7 @@ Installations
 
 ```sh
 react-native init myApp && cd myApp
-npm install react-native-cli babel babel-core babel-preset-react-native babel-preset-stage-0 --save-dev
+npm install babel babel-core babel-preset-react-native babel-preset-stage-0 --save-dev
 echo '{ "presets": ["react-native", "stage-0"] }' > .babelrc
 ```
 
