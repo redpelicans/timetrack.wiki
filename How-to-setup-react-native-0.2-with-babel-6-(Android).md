@@ -97,6 +97,9 @@ remove react-native local binary:
 rm -f node_modules/.bin/react-native
 ```
 
+Generating Signed APK
+----------------
+Check here for generate release app : https://facebook.github.io/react-native/docs/signed-apk-android.html
 
 Boilerplate
 -----------
