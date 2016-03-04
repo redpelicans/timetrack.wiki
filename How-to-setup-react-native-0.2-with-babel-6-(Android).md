@@ -96,8 +96,35 @@ and replace all 'com.yourapp' in this files:
 - edit ```android/app/src/main/AndroidManifest.xml```
 - edit ```android/app/src/main/java/com/<YourAppName>/MainActivity.java```
 
-*************************
 
+**********************
+Generating Signed APK
+----------------
+Check here for generate release app : https://facebook.github.io/react-native/docs/signed-apk-android.html
+
+***********************
+Boilerplate
+-----------
+You can directly use my [react_native_android_boilerplate](https://github.com/guillaumearm/react-native-android-boilerplate.git)
+
+
+***********************
+Flow type checker
+------------------
+[Flow](http://flowtype.org/) is a **static type checker** for JavaScript. It can be used to catch common bugs in JavaScript programs before they run.
+
+Check the [official documentation](http://flowtype.org/docs/).
+
+### In practice
+For say to flow what file you want to check
+- Add this comment at the top of the file :
+```javascript
+/* @flow */
+```
+
+More info [on this page](http://flowtype.org/docs/existing.html).
+
+*************************
 Troubleshooting
 -----------------
 If react-native say something like that : 
@@ -112,15 +139,3 @@ remove react-native local binary:
 ```
 rm -f node_modules/.bin/react-native
 ```
-
-**********************
-
-Generating Signed APK
-----------------
-Check here for generate release app : https://facebook.github.io/react-native/docs/signed-apk-android.html
-
-***********************
-
-Boilerplate
------------
-You can directly use my [react_native_android_boilerplate](https://github.com/guillaumearm/react-native-android-boilerplate.git)
