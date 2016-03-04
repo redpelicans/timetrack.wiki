@@ -91,10 +91,10 @@ Setup your application id and application name
 
 ### Application id :
 choose an application id (example : com.redpelicans.timetrack),
-and replace all 'com.example.yourapp' in this files:
+and replace all 'com.yourapp' in this files:
 - edit ```android/app/build.gradle```
 - edit ```android/app/src/main/AndroidManifest.xml```
-- edit ```android/app/src/main/java/MainActivity.java```
+- edit ```android/app/src/main/java/com/*/MainActivity.java```
 
 *************************
 
