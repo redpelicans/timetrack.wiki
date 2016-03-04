@@ -82,6 +82,22 @@ It could take a while.
 
 **At this point, you should have the default hello world displaying on your device, not really awesome, but if it works, you can work with babel 6 and his presets react-native and stage-0 :)**
 
+************************
+
+Setup your application id and application name
+------------------
+### Application name :
+- edit ```android/app/src/main/res/values/strings.xml``` and replace ExampleApp by your app name.
+
+### Application id :
+choose an application id (example : com.redpelicans.timetrack),
+and replace all 'com.example.yourapp' in this files:
+- edit ```android/app/build.gradle```
+- edit ```android/app/src/main/AndroidManifest.xml```
+- edit ```android/app/src/main/java/MainActivity.java```
+
+*************************
+
 Troubleshooting
 -----------------
 If react-native say something like that : 
@@ -97,9 +113,13 @@ remove react-native local binary:
 rm -f node_modules/.bin/react-native
 ```
 
+**********************
+
 Generating Signed APK
 ----------------
 Check here for generate release app : https://facebook.github.io/react-native/docs/signed-apk-android.html
+
+***********************
 
 Boilerplate
 -----------
