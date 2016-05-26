@@ -27,4 +27,16 @@ One can access timetrack only with `access` role and a registered email
 * create: `admin` role
 * delete/edit: `admin` role and mission is closed
 * view/list : everybody
+
 ## Notes
+
+* create: everybody on all entities
+* edit/delete: `admin` and author
+* view/list : everybody, except private notes limited to admin
+
+## Events
+
+* create: everybody
+* edit: a locked event cannot be edited ; if user is `admin` or manager of the user for event's mission or the event's worker
+* delete: `admin` or event's worker
+* view/list : everybody
