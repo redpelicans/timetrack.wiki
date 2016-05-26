@@ -24,4 +24,7 @@ One can access timetrack only with `access` role and a registered email
 
 ## Missions
 
+* create: `admin` role
+* delete/edit: `admin` role and mission is closed
+* view/list : everybody
 ## Notes
