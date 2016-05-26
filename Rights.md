@@ -16,6 +16,11 @@ One can access timetrack only with `access` role and a registered email
 
 ## People
 
+* create: users with `roles` 
+* edit: users with `roles` can edit companies except worker ones only editable by `admin`
+* delete: users with `roles` and targeted person should not have missions and events. A worker can only be deleted by an `admin`
+* view/list : everybody
+
 
 ## Missions
 
