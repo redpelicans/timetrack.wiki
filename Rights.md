@@ -36,7 +36,7 @@ One can access timetrack only with `access` role and a registered email
 
 ## Events
 
-* create: everybody
+* create: everybody, only with status === 'toBeValidated'
 * edit: a locked event cannot be edited ; if user is `admin` or manager of the user for event's mission or the event's worker
-* delete: `admin` or event's worker
+* delete: `admin` if status != locked, user or manager if status == 'toBaValidated'
 * view/list : everybody
